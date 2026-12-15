@@ -1,0 +1,10 @@
+# PlatformIO 编译产物
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# 编辑器 / 系统
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
